@@ -8,13 +8,15 @@ The home page after login: a greeting, quick stats, quick-access cards to Countr
 
 Session-based login, with CSRF protection and a router guard keeping the dashboard behind authentication.
 
-![Login page](https://raw.githubusercontent.com/LinaYorda/drf-purchase-api/blob/frontend-vue/docs/screenshots/drf-purchase-api-countries-table.png)
+![Login page](https://raw.githubusercontent.com/LinaYorda/drf-purchase-api/main/docs/screenshots/drf-purchase-api-login.png?v=2)
+
 
 ## Countries
 
 A paginated, searchable table of reference data.
 
-![Countries table](https://raw.githubusercontent.com/LinaYorda/drf-purchase-api/main/docs/screenshots/drf-purchase-api-countries-table.png)
+![Purchases table](https://raw.githubusercontent.com/LinaYorda/drf-purchase-api/main/docs/screenshots/drf-purchase-api-purchases-table.png?v=2)
+
 
 ## Purchases
 
