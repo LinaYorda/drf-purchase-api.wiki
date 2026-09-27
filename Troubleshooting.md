@@ -1,5 +1,3 @@
-# Troubleshooting
-
 Real problems hit while building this project, and how they were solved.
 
 ## "Access-Control-Allow-Origin" / CORS errors
