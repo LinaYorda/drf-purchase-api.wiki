@@ -1,4 +1,4 @@
-# User roles
+# Roles
 
 Access is controlled with two Django groups. **These groups don't exist until someone creates them** — see [Setup and installation](Setup-and-installation).
 
