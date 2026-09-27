@@ -1,5 +1,3 @@
-# Setup and installation
-
 **Prerequisites:** Python 3.13, [uv](https://docs.astral.sh/uv/), Node.js
 
 ## Backend
