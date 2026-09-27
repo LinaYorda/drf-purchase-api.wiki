@@ -37,6 +37,3 @@ Use `git commit --no-edit` to accept Git's default merge message, or set a frien
 
 Usually a typo in the class name — e.g. `ml-auto-right` (doesn't exist; the class is `ml-auto`), `bnt-ghost` (should be `btn-ghost`), or `menu-compact` (renamed to `menu-sm` in daisyUI 5). An unknown class name is silently ignored, so nothing breaks, it just has no visible effect. Check the exact spelling against [daisyui.com](https://daisyui.com) or [tailwindcss.com](https://tailwindcss.com/docs).
 
-## Merge conflicts between feature branches
-
-Happens when two branches edit the same lines (e.g. both add a URL to `config/urls.py`, or both change the same line in a serializer). Resolve by keeping both sides' intent, not by blindly picking one — see the commit history around the `frontend-vue` → `dev` merge for a worked example.
