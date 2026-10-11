@@ -15,7 +15,7 @@ Session-based login, with CSRF protection and a router guard keeping the dashboa
 
 A paginated, searchable table of reference data.
 
-![Purchases table](https://raw.githubusercontent.com/LinaYorda/drf-purchase-api/main/docs/screenshots/drf-purchase-api-purchases-table.png?v=2)
+![Purchases table](https://raw.githubusercontent.com/LinaYorda/drf-purchase-api/main/docs/screenshots/drf-purchase-api-countries-table.png?v=2)
 
 
 ## Purchases
