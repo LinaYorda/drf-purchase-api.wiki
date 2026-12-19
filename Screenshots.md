@@ -20,15 +20,27 @@ A paginated, searchable table of reference data.
 
 ## Purchases
 
-Purchases with expandable rows showing the items in each one.
+Purchases with expandable rows showing the items in each one. Searchable by city/address/country/product name, and filterable by country and price range.
 
 ![Purchases table](https://raw.githubusercontent.com/LinaYorda/drf-purchase-api/main/docs/screenshots/drf-purchase-api-purchases-table.png)
+
+## Purchased Items
+
+A flat, searchable catalog of every product sold across all purchases — independent of which order it came from, unlike the nested items view on the Purchases table above.
+
+![Purchased items table](https://raw.githubusercontent.com/LinaYorda/drf-purchase-api/main/docs/screenshots/drf-purchase-api-purchased-items-table.png)
 
 ## Shipping status
 
 A tracking-number lookup, restricted to users in the Managers group — see [User roles](User-roles).
 
 ![Shipping status lookup](https://raw.githubusercontent.com/LinaYorda/drf-purchase-api/main/docs/screenshots/drf-purchase-api-shipping-status-table.png)
+
+## Dark mode
+
+A theme toggle in the header switches between daisyUI's light and dark themes, persisted across reloads via `localStorage`.
+
+![Dark mode](https://raw.githubusercontent.com/LinaYorda/drf-purchase-api/main/docs/screenshots/drf-purchase-api-dark-mode.png)
 
 ## Grafana Dashbords
 

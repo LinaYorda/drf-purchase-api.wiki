@@ -13,16 +13,17 @@ Base URL: `http://localhost:8000/api/`. All endpoints require an authenticated s
 
 | Method | Path | Auth | Description |
 |---|---|---|---|
-| GET | `/countries/` | Any logged-in user | Paginated list. Supports `?page=` and `?search=`. |
+| GET | `/countries/` | Any logged-in user | Paginated list. Supports `?page=` and `?search=` (matches name, continent, country code). |
 
 ## Purchases
 
 | Method | Path | Auth | Description |
 |---|---|---|---|
-| GET | `/purchases/` | Any logged-in user | Paginated list. Each purchase includes its `items` array. |
+| GET | `/purchases/` | Any logged-in user | Paginated list. Each purchase includes its `items` array. Supports `?page=`, `?search=` (matches city, address, postal code, country name, product name), `?country=<id>` (exact match), `?price_min=`/`?price_max=`, and `?purchase_date_after=`/`?purchase_date_before=` (date ranges). |
 | GET | `/purchases/<id>/` | Any logged-in user | One purchase, with items. |
 | POST / PUT / PATCH / DELETE | `/purchases/` or `/purchases/<id>/` | **Managers only** | Create, update, or delete. |
-| GET | `/purchased-items/<id>/` | Any logged-in user | A single purchased item (detail only — there's no list endpoint). |
+| GET | `/purchased-items/` | Any logged-in user | Paginated list of every purchased item across all purchases (a flat catalog, not nested under a purchase). Supports `?page=` and `?search=` (matches product name). |
+| GET | `/purchased-items/<id>/` | Any logged-in user | A single purchased item. |
 
 Example `GET /purchases/394/` response:
 ```json
