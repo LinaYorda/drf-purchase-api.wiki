@@ -29,3 +29,15 @@ Purchases with expandable rows showing the items in each one.
 A tracking-number lookup, restricted to users in the Managers group — see [User roles](User-roles).
 
 ![Shipping status lookup](https://raw.githubusercontent.com/LinaYorda/drf-purchase-api/main/docs/screenshots/drf-purchase-api-shipping-status-table.png)
+
+## Grafana Dashbords
+
+Two Grafana dashboards: 'Django Observability' (Prometheus + Loki — request rate, latency, error rate, live logs) for infra health, and 'Business Metrics' (SQLite data source via frser-sqlite-datasource) querying the app's own database directly for application-level data — revenue and purchase volume per day, top countries and products, and average order value.
+
+<img width="1632" height="959" alt="django-observability" src="https://github.com/user-attachments/assets/0499c3b7-f58f-4b3e-a987-5ab709484d93" />
+
+
+<img width="1662" height="951" alt="business-metrics-sql-dashboard" src="https://github.com/user-attachments/assets/e9033838-9d80-4ec8-9c5f-d72299f7aebe" />
+
+
+
